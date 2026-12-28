@@ -1,0 +1,22 @@
+# Rust build output
+/target/
+
+# Local runtime data (SQLite database, WAL files, OCR models)
+/data/
+*.db
+*.db-shm
+*.db-wal
+/ocr/
+
+# Local environment and scratch files
+.env
+.env.*
+!.env.example
+.scratch/
+.DS_Store
+Thumbs.db
+
+# Local logs, process files, and backups
+*.log
+*.pid
+*.tar.gz

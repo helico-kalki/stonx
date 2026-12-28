@@ -1,0 +1,25 @@
+[package]
+name = "stonx"
+version = "0.1.0"
+edition = "2021"
+description = "Stonx — a self-hosted, ISIN-first investment research and personal finance cockpit"
+license = "CC0-1.0"
+
+[dependencies]
+axum = { version = "0.8", features = ["multipart"] }
+chrono = { version = "0.4", features = ["serde"] }
+futures = "0.3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp"] }
+ocrs = "0.14"
+pdf-extract = "0.12"
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rten = { version = "0.28", default-features = false }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "signal"] }
+
+[profile.release]
+opt-level = 2
+strip = true
